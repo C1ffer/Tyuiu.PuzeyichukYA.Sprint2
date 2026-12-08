@@ -1,7 +1,12 @@
 <Solution>
   <Folder Name="/Task0/">
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint2.Task0.V7.Lib/Tyuiu.PuzeyichukYA.Sprint2.Task0.V7.Lib.csproj" />
     <Project Path="Tyuiu.PuzeyichukYA.Sprint2.Task0.V7.Test/Tyuiu.PuzeyichukYA.Sprint2.Task0.V7.Test.csproj" />
     <Project Path="Tyuiu.PuzeyichukYA.Sprint2.Task0.V7/Tyuiu.PuzeyichukYA.Sprint2.Task0.V7.csproj" />
   </Folder>
-  <Project Path="Tyuiu.PuzeyichukYA.Sprint2.Task0.V7.Lib/Tyuiu.PuzeyichukYA.Sprint2.Task0.V7.Lib.csproj" />
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint2.Task1.V16.Lib/Tyuiu.PuzeyichukYA.Sprint2.Task1.V16.Lib.csproj" Id="fb9b5c1c-96d7-4ecc-bb9e-632aae928a50" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint2.Task1.V16.Test/Tyuiu.PuzeyichukYA.Sprint2.Task1.V16.Test.csproj" Id="c6bd0e19-a000-41fc-99f2-dec3f089a1f0" />
+    <Project Path="Tyuiu.PuzeyichukYA.Sprint2.Task1.V16/Tyuiu.PuzeyichukYA.Sprint2.Task1.V16.csproj" Id="cd186b26-a9ea-484a-a6ec-a95ff95ff427" />
+  </Folder>
 </Solution>
